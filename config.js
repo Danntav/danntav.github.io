@@ -247,7 +247,9 @@ const SITE_CONFIG = {
         { type: "list", items: [
             "LoRa uplink: I want to use an RFM95W module bridging the Master out to the internet;",
             "A small backend server to receive the LoRa data, store it, and serve a simple dashboard for live reactor readings;",
+            "Introduce additional cmd=[number] options so the system can request specific readings or perform different operations.",
           ] },
+	{ type: "image",  src: "assets/projects/project_wetlands/dashboard.png", caption: "Dashboard example with Grafana" },
         { type: "text", value: "I did the full stack alone — schematic, PCB, firmware, enclosure — and the retry/ACK logic ended up being the part I iterated on most. A single dropped packet used to mean a missing 5-minute slot in the log; now it just costs a couple of seconds and a quiet retry.", align: "justify" },
       ],
     },
