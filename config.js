@@ -513,6 +513,24 @@ const SITE_CONFIG = {
     },
 
     {
+      title: "Introduction to Algorithms",
+      author: "Thomas Cormen et. al.",
+      status: "read",
+      stars: 5,
+      cover: "/assets/books/Introduction_to_Algorithms_Cormen.png",
+      note: "",
+    },
+
+    {
+      title: "Introduction to The Design and Analysis of Algorithms",
+      author: "Anany Levitin",
+      status: "read",
+      stars: 5,
+      cover: "/assets/books/Analyses_of_Algorithms_levitin.jpg",
+      note: "",
+    },
+
+    {
       title: "C Programming Language",
       author: "Brian W. Kernighan, Dennis M. Ritchie",
       status: "rec",
