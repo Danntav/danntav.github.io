@@ -3,8 +3,8 @@ const SITE_CONFIG = {
   /* ── PERSONAL INFO ──────────────────────────────────────── */
   name: "Daniel O. Tavares",
   role: "Master Computer Engineering student",
-  subrole: "Embedded Software || Hardware || FPGA || Robotics",
-  bio: `Master Computer Engineering student who loves to do projects.`,
+  subrole: "FPGA || Embedded || Firmware || ASM || C",
+  bio: `Master Computer Engineering student who likes to do projects.`,
 
   /* Header background image path. */
   headerImage: "assets/images/general/header-bg.jpg",
@@ -68,8 +68,27 @@ const SITE_CONFIG = {
        once you're done.
     ───────────────────────────────────────────────────── */
     {
+      id: "YOTT",
+      title: "FPGA P&R Algorithm",
+      year: "2026",
+      summary: "Implementing YOTO and YOTT algorithm for FPGA PnR",
+      tags: ["FPGA", "PnR", "YOTO/YOTT", "VTR", "accelerator", "Python"],
+      coverImage: "assets/projects/project_YOTT/cover.png",
+      content: [
+        { type: "text", value: "Context", bold: true, size: "large" },
+        { type: "text", value: "Final project of Master's course INF610 - Algorithms and Data Structs\n The project is based on the FPGA Place and Route problem, which is related to map specifics PE (Process Elements) into the physical location of the silicon chip and interconnect them. Since this project has to be executable and, to demonstrate this step on a real FPGA could take hours/days, I decided to make it simulated within Google Colab.", align: "justify"},
+        { type: "text", value: "So the idea is to simulate the placement of components on a 2D grid and measure the total cost of the digraph. I'm going to test this approach between 3 different algorithms: YOTO, YOTT and SA. YOTO means \"You Only Transverse Once\", YOTT \"You Only Transverse Twice\", and SA means \"Simulated Annealing\". YOTO/YOTT were developed by my supervisor and he has a few articles published by this topic, check it out some of them if you want to learn them more in depth:", align: "align"},
+        { type: "list", items: [
+            "https://sol.sbc.org.br/index.php/ctd/article/download/20791/20617/",
+            "https://dl.acm.org/doi/fullHtml/10.1145/3477038",
+            ],
+        },
+        { type: "text", value:"SA (or Simulated Annealing) is a probabilistic heuristic used in different kinds of problem including FPGA PnR " , align: "align"},
+    ],},
+    
+    {
       id: "mr3220",
-      title: " Custom OpenWRT Firmware",
+      title: "Custom OpenWRT Firmware",
       year: "2026",
       summary: "Custom Firmware for TP-Link MR-3220 router. New daemons, procd, services, API, custom GPIO, and making it a HTTP/MQTT and a small-scale gaming server.",
       tags: ["Firmware", "Linux", "C", "daemon", "procd", "Embedded", "Makefile", "SDK", ".ipk"],
@@ -391,13 +410,13 @@ const SITE_CONFIG = {
       period: "2026 — 2028",
       degree: "M.Sc. Computer Science",
       institution: "Federal University of Viçosa",
-      description: "",
+      description: "FPGA, HLS, Xilinx, Altera",
     },
     {
       period: "2021 — 2026",
       degree: "B.S. Computer Engineering",
       institution: "Viçosa University Center",
-      description: "Focus on embedded systems, IoT and Low Level development (Assembly, FPGA, C).",
+      description: "Focus on embedded systems, IoT and Low Level development (Assembly, C).",
     },
     {
       period: "2016 — 2018",
@@ -429,7 +448,7 @@ const SITE_CONFIG = {
     {
       period: "2025",
       role: "Automation Engineer Intern",
-      company: "testRigot",
+      company: "testRigor",
       description: "Automated self-tests for Chrome & Android/iOS apps using TestRigor’s framework.",
     },
     {
@@ -447,7 +466,7 @@ const SITE_CONFIG = {
   ],
 
   skills: [
-    "Python", "C", "Firmware", "ESP32", "OpenCV", "Linux", "Git / GitHub", "SolidWorks","Electronics", "MQTT / IoT",
+    "FPGA", "HLS", "C", "Firmware", "Python", "Linux", "Git", "SolidWorks","Electronics", "IoT",
   ],
 
   languages: [
@@ -518,7 +537,7 @@ const SITE_CONFIG = {
       status: "read",
       stars: 5,
       cover: "/assets/books/Introduction_to_Algorithms_Cormen.png",
-      note: "",
+      note: "More in depth in advanced topics",
     },
 
     {
@@ -527,7 +546,7 @@ const SITE_CONFIG = {
       status: "read",
       stars: 5,
       cover: "/assets/books/Analyses_of_Algorithms_levitin.jpg",
-      note: "",
+      note: "More complete for the introduction of the topic",
     },
 
     {
@@ -553,21 +572,23 @@ const SITE_CONFIG = {
 
   about: {
     content: [
-      { type: "text", value: "Hi! I'm Daniel, a M.Sc. Computer Engineering student, from Minas Gerais, Brazil\nFor me, understanding the low level world and how everything comes together as a whole, is the real magic.." },
+      { type: "text", value: "Hello, I'm Daniel, a M.Sc. Computer Science student, from Minas Gerais, Brazil", align: "center" },
+      { type: "text", value: "\"Understand the basics, and you can understand the world.\"", align: "center" },
       { type: "image", src: "assets/images/general/profile.jpg", caption: "" },
-      { type: "text", value: "Outside of engineering, I really enjoy camping and going in some adventures. Music also fills part of my time.\n In my spare time during the week, I usually read and study philosophy/theology." },
+      { type: "text", value: "Outside of engineering, I really enjoy camping and going in some adventures. Music also fills part of my time. In my spare time during the week, I usually read and study philosophy/theology." },
     ],
     currentlyExploring: [
       "FPGA",
-      "Embedded System",
       "Assembly/Low Level",
+      "Embedded System",
       "RF & HAM Radio",
+      "IoT, Hardware",
     ],
     tableData: [
       { label: "Location",      value: "Minas Gerais, Brazil" },
       { label: "Major",         value: "Computer Engineering" },
-      { label: "University",    value: "Univicosa" },
-      { label: "Interests",     value: "FPGA, Low-Level, IoT, Hardware, RF" },
+      { label: "Master's",      value: "Computer Science" },
+      { label: "University",    value: "Federal University of Vicosa" },
     ],
   },
 
