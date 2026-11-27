@@ -1,0 +1,62 @@
+# status: rec      → Recommend    (green)
+#         read     → Already read (gray)
+#         reading  → Reading now  (blue)
+# stars: 0-5      cover: path to image (leave "" for a blank cover)
+# note accepts inline Markdown (**bold**, *italic*)
+
+books:
+  - title: Programação de Sistemas Embarcados
+    author: Almeida et al.
+    status: read
+    stars: 3
+    cover: assets/books/Prog_Sistemas_Embarcados_Almeida_etal.jpg
+    note: Introduction to the topic, with glimpses of hard concepts. Many typos in both code and text, so I couldn't really trust it.
+
+  - title: Low Level Programming
+    author: Igor Zhirkov
+    status: reading
+    stars: 5
+    cover: assets/books/Low_level_Zhirkov.jpg
+    note: ""
+
+  - title: Shell Script Profissional
+    author: Aurelio Marinho Jargas
+    status: reading
+    stars: 4
+    cover: assets/books/Shell_script_Aurelio.jpg
+    note: ""
+
+  - title: Digital Systems - Principles and Applications
+    author: Ronald J. Tocci, Neal S. Widmer, Gregory L. Moss
+    status: rec
+    stars: 5
+    cover: assets/books/Digital_Systems_Tocci.jpg
+    note: THE most important book for understanding the principles of every digital circuit and architecture. My personal favorite.
+
+  - title: Python Crash Course
+    author: Eric Matthes
+    status: read
+    stars: 5
+    cover: assets/books/Python_crash_course_Eric.jpg
+    note: ""
+
+  - title: Introduction to Algorithms
+    author: Thomas Cormen et al.
+    status: read
+    stars: 5
+    cover: assets/books/Introduction_to_Algorithms_Cormen.png
+    note: More in depth in advanced topics
+
+  - title: Introduction to The Design and Analysis of Algorithms
+    author: Anany Levitin
+    status: read
+    stars: 5
+    cover: assets/books/Analyses_of_Algorithms_levitin.jpg
+    note: More complete for the introduction of the topic
+
+  - title: C Programming Language
+    author: Brian W. Kernighan, Dennis M. Ritchie
+    status: rec
+    stars: 5
+    cover: assets/books/C_Programming_Language_Kernighan.jpg
+    note: Top 1 must read book for low level programmer.

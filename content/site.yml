@@ -1,0 +1,41 @@
+# ─────────────────────────────────────────────────────────────
+#  General site settings
+#  Tip: text containing ": " (colon + space) must be in quotes.
+# ─────────────────────────────────────────────────────────────
+
+name: Daniel O. Tavares
+role: M.Sc. Computer Science student
+subrole: FPGA || Embedded || Firmware || ASM || C
+
+avatar: assets/images/general/profile_personal.jpg
+banner: assets/images/general/header-bg.jpg   # strip behind the photo in the sidebar (delete to hide)
+cv: assets/pdfs/cv.pdf
+
+social:
+  - { label: GitHub,   url: "https://github.com/Danntav",                   icon: github }
+  - { label: LinkedIn, url: "https://www.linkedin.com/in/daniel-otavares/", icon: linkedin }
+  - { label: Email,    url: "mailto:danieloftavares@gmail.com",             icon: email }
+
+# Projects, in the order they appear (newest first).
+# Each name is a file in content/projects/<name>.md
+projects:
+  - YOTT
+  - mr3220
+  - server
+  - wetlands
+  - ur10-tcc
+  - tagbot
+  - machv1
+
+# How many projects show on the Home page ("Selected projects")
+home_projects: 4
+
+# Standalone snippet / gist at the bottom of the Projects page (remove "url" to hide)
+snippet:
+  title: Win 10 / 11 debloat script
+  description: Created this snippet to automate removing all win10/11 garbage that comes pre-installed. Just have to run it on a privileged PowerShell.
+  url: https://gist.github.com/Danntav/89c987fa4f38316d2ad1c35134075970
+
+contact_intro: |
+  Let's chat! Send me a message. I'd be more than happy to talk.
+  I usually reply faster on email.
