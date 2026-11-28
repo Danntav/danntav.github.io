@@ -3,6 +3,7 @@ title: Robotic Manipulation System Based on Computer Vision
 year: 2025
 summary: "Simulated UR10 pick-and-place system: PID/LQR control with an OpenCV vision pipeline for color-based object classification."
 tags: [Python, OpenCV, CoppeliaSim, PID, LQR, Computer Vision, Robotics]
+github: https://github.com/Danntav/ur10-vision-manipulation
 cover: assets/projects/project_ur10-tcc/cover.jpg
 ---
 

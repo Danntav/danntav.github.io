@@ -6,11 +6,10 @@ tags: [Drone, PID, BetaFlight, ArduPilot, QGroundControl]
 cover: assets/projects/project_machv1/closeup.jpg
 ---
 
-Nicknamed 'MACHv1', this is a drone built from scratch with the aim of achieving high speeds while also being highly maneuverable.
+Nicknamed 'MACH', this is a drone built from scratch with the aim of achieving high speeds while also being highly maneuverable.
+The v1 implies that improvements or a v2 are being considered.
 
 ## Build
-
-'MACHv1' stands for 'Maneuverable Aerial Craft for High-Speed'. Therefore, v1 implies that improvements or a v2 are being considered.
 
 ![Workspace](assets/projects/project_machv1/drone_workspace.jpg)
 
@@ -63,7 +62,7 @@ Since I'm using an analog video transmitter (VTX), the image is not as crisp as 
 
 ![Flight Test](assets/projects/project_machv1/test_flight.mp4)
 
-If you pay attention to the bottom left of the screen, that information was a little off, both the direction and the altitude. I have adjusted that since the last flight.
+If you pay attention to the bottom left of the screen, both the direction and the altitude were a little off. I have adjusted that since the last flight.
 
 ## Results
 

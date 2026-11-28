@@ -4,7 +4,7 @@
 experience:
   - period: 2026 — present
     role: Member — Research Team
-    company: FPGA Research Group / UFV
+    company: LESC - UFV's FPGA Research Group
     description: Development of embedded projects for academic research.
 
   - period: 2026 — present

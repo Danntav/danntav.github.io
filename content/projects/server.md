@@ -16,7 +16,7 @@ In short, my main issues with web applications in general are ads and ownership.
 
 ## Background
 
-I worked for two years as a Network Engineer Intern in a multinational company side-by-side with CCIE-certified architects planning, design and troubleshooting various network devices and protocols. Although I didn’t pursue this career path, the experience gave me a good understanding and overview on how everything is being connected. And it definitely helped me set my server up, even though A LOT of things went wrong on the way.
+I worked for two years as a Network Engineer Intern side-by-side with CCIE-certified architectures planning, design and troubleshooting various network devices and protocols. Although I didn’t pursue this career path, the experience gave me a good understanding and overview on how everything is being connected. And it definitely helped me set my server up, even though A LOT of things went wrong on the way.
 
 ## Initial Idea
 
@@ -24,11 +24,11 @@ At first, I was setting up my server the way that it came to my mind. Naturally,
 
 ![Diagram example I found on Reddit](assets/projects/project_server/diagramExample.jpg)
 
-Since my budget for building the server was somewhat restricted (and my personal demands were different) I had to modify some of the ideas of the diagram. To be honest, I didn’t plan EVERYTHING beforehand, I had to test what worked best and then build something robust enough to meet my needs. [The diagram of my server is at the end of this post.]
+Since my personal (and budget) demands were different I had to modify some of the ideas of the diagram. To be honest, I didn’t plan EVERYTHING beforehand, I had to test what worked best and then build something robust enough to meet my needs. [The diagram of my server is at the end of this post.]
 
 ## Hardware
 
-I didn’t use specialized hardware for my server. I had a (not so) old Intel Xeon X99 lying around, so I used it as the main component. The server also features 32GB of DDR4 RAM, a 256GB SSD for the OS; five 1TB HDDs for data storage and an old graphics card just for video output. I plan to get a better GPU in the future if I need to run an AI model, but for now, I’m keeping it as is.
+I had a (not so) old Intel Xeon X99 lying around, so I used it as the main component. It is ideal since it has 10 cores / 20 threads. The server also features 32GB of DDR4 RAM, a 256GB SSD for the OS; five 1TB HDDs for data storage and an old graphics card just for video output. I plan to get a better GPU in the future if I need to run an AI model, but for now, I’m keeping it as is.
 
 As I mentioned, the initial idea is to keep everything as simple as possible. Later on, I want to use my own router, a L3 switch, NAS, and so on.
 
@@ -38,15 +38,15 @@ As I mentioned, the initial idea is to keep everything as simple as possible. La
 | Case | Custom |
 | Motherboard | Machinist X99 |
 | CPU | Intel Xeon E2666 |
-| RAM | 2x 16GB Machinist |
+| RAM | 2x 16GB Machinist DDR4 |
 | GPU | Old ZOTAC |
 | SSD | 256GB ADATA |
 | HDDs | 5x 1TB Seagate |
 
 *Server components*
 
-![](assets/projects/project_server/hardware.jpg)
-![](assets/projects/project_server/storage.jpg)
+![Components](assets/projects/project_server/hardware.jpg)
+![Storage](assets/projects/project_server/storage.jpg)
 
 ## Setup
 
